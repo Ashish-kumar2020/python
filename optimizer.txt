@@ -1,0 +1,16 @@
+# Optimizer -> it is an algorithm responsible for updating the weights and biases of a neural network using the gradients calculated during backpropagations.
+
+Training Process:
+    1. Forward Progation -< Generate prediction
+    2. Loss FUnction -< Calculate error
+    3. backpropagations -< Calculate gradients
+    4. Optimizer -< Update weights and biases
+
+HOw do we decide the size of each update?
+
+1. SGD -> Stochastic Gradient Descent
+    It is one of the simplest optimization algorithm and it uses the gradient and learning rate to update each parameter
+2. Adam -> Adaptive Momemnt Estimation -< it is an advanced Optimizer
+    It combines two important idea:
+        1. Uses information from previous gradient to build a running direction
+        2. Adjusts the effective step size for individual paramters based on their gradient history

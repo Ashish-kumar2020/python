@@ -1,0 +1,37 @@
+A Neural network makes prediction, but its predictions can be wrong. How does it know how wrong it is?
+
+Loss Function -> A loss function measures the difference between the model's prediction and the actual answer(target)
+
+example:
+input Data:
+    House size : 1500sq.ft
+    Bedroom : 3
+    Location score: 8
+
+    Actual Price -> $300000 
+    Predicted Price -> $350000
+
+    Prediction error -> 350000 - 300000 ==> 50000
+
+    The model overestimate the house price by $50k
+
+    The loss function converts this difference into a numerical value that helps us evaluate the model's prediction
+
+Mean Squared Error(MSE)
+    -> MSE is commonly used for regression problem, such as predicting:
+        -> House price
+        -> Temperature
+        -> Sales Revenue
+        -> Stock price
+Other common loss functions
+ 1. MSE -> regression
+ 2. MAE -> regression
+ 3. Binary Cross Entropy -> Binary Classification
+ 4. Categorical Cross-Entropu -> Multiclass Classification
+
+
+Why do we need loss function?
+
+Training Process: Forward Propagation(Generate Prediction) -> Loss Function (Measure prediction error) -> Backpropagation(Calculate how weights contributed to the error) -> Optimizer(Adjust weights and biases)
+
+Note : Without a loss function , the model has no defined objective for measuring how good or bad its predictions are.

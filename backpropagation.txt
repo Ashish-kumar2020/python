@@ -1,0 +1,50 @@
+Forward propagation generates predictions.
+Loss functions calculate prediction errors.
+Gradients tell us how the loss changes when weights change.
+Optimizers update weights.
+
+What is Backpropagation?
+    It is the process of calculating gradients of the loss with respect to every trainable weight and bias in a neural network
+    In simple terms:
+        - Forward propagation moves from input to output.
+        - Backpropagation moves backward from the loss toward the input layers.
+
+    Its main responsibility is to calculate how much each weight and bias contributed to the final loss.
+
+What happens during backpropagation?
+Suppose the model makes an incorrect prediction.
+
+Step 1: Calculate the loss at the output.
+
+Step 2: Calculate gradients for the output layer's weights and biases.
+
+Step 3: Pass gradient information backward to the hidden layer.
+
+Step 4: Calculate gradients for the hidden layer's weights and biases.
+
+This continues until gradients have been calculated for all trainable parameters.
+
+Backpropagation does not keep moving backward until the loss becomes zero or minimized.
+
+Backpropagation calculates gradients. Once it has calculated the gradients for all trainable parameters, its job is finished for that training iteration.
+
+Backpropagation calculates the gradient for every trainable weight and bias in the neural network.
+A bias is a trainable parameter in a neural network that allows a neuron to adjust its output independently of the input values.
+
+
+The Chain Rule is a mathematical technique that helps us understand how a change in one variable affects another variable when multiple operations are connected.In neural networks, we use it during backpropagation to calculate how much each weight and bias contributes to the final loss.
+
+
+Understand with a simple example
+Imagine a neural network:
+    1. Input goes into a neuron.
+    2. The neuron multiplies the input by a weight.
+    3. The result passes through an activation function.
+    4. The output contributes to the final prediction.
+    5. The loss function calculates the error.
+Now suppose the final loss is high.
+
+
+- Chain Rule: Mathematical technique for calculating connected dependencies.
+- Backpropagation: Uses the Chain Rule to calculate gradients backward through the network.
+- Optimizer: Uses those gradients to update weights and biases.

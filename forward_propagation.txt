@@ -1,0 +1,17 @@
+# Forward Propagation -> it is the process of passing input data through a neural network to generate a prediction
+
+Input -> calculations -> activation functions -> output
+
+How it works:
+    A neuron performs two operations:
+        1. Calculate the weighted sum and add bias.
+        2. Apply an activation function.
+                Z = XW + b = f(z)
+
+        Where:
+            x = input data
+            W = weights
+            b = bias
+            Z = result before activation
+            f = activation function
+            A = result after activation

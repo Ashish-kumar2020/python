@@ -1,0 +1,55 @@
+
+The problem if we only use weighted sums, it will stacking multiple neural network layers and still produces a linear transformation. that limits the patterns the network can learn. Activation functions solve this by introducing non linearity.
+
+
+# What is Activation function -> it takes the neuron's calculated value z and transforms it into an output. Activation function determines what value the neuron passes to the next layer.
+
+# Important Activation functions
+1. ReLu (Rectified Linear Unit)
+    f(x) = max(0,x)
+
+    In Simple Terms:
+        1. if the input is positive, return the same value.
+        2. if input is negative, return zero.
+
+    Example:
+        input           ReLU output
+        -5                  0
+        -2                  0
+        0                   0
+        3                   3
+        10                  10
+
+
+2. Sigmoid -> It converts any real valued input into a value between 0 and 1
+
+    f(x) = 1 / 1 + e^-x
+
+    Examples:
+        Input               Approximate output
+        -5                      0.007
+        -2                      0.119
+        0                       0.5
+        2                       0.881
+
+0.95 → 95% estimated probability of spam
+0.10 → 10% estimated probability of spam
+
+It is commonly used in binary classification output layers
+
+3. Tanh ->it converts values into a range between -1 and 1 -> f(x) = tanh(x)
+
+4. Softmax -> it converts a collection  of scores into probabilites that sum to 1
+let say we have 
+scores = [2.0, 1.0, 0.1] after running softmax - [0.659, 0.242, 0.099] -> the probabilites sum to 1
+It is commonly used in multiclass classification output layers
+
+
+# Which activation function should we use?
+
+Activation          Typical usage
+ReLU                Hidden layer
+Sigmoid             Binary classification output
+Tanh                Some hidden layers and specialized architectures
+Softmax             Multiclass classification output
+

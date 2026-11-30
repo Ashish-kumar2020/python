@@ -1,0 +1,34 @@
+WHat is a training loop?
+    -> It is a repeated process in which a neural network:
+        - Make predictions
+        - Measures prediction errors
+        - Calculate gradients
+        - Update weights and biases
+        - Repeats the process to improve prediction
+
+
+Workflow:
+
+1. Initialize weights and biases -> Assign starting parameter
+2. Forward Propagation -> Generate prediction
+3. Loss Calculation -> Compare predictions with actual values
+4. Backpropagation -> Calculate gradient for weights and biases
+5. Optimizer -> Update weights and biases
+
+
+What is an epoch?
+An epoch means one complete pass through the entire training dataset.
+
+Suppose we have 1,000 house records.
+
+If we train for 10 epochs, the model processes the complete dataset 10 times.
+
+Each epoch contains multiple training iterations (batches).
+
+Important terminology:
+Term	Meaning
+
+1. Dataset	Complete training data
+2. Batch	A subset of training data
+3. Iteration	One training update using a batch
+4. Epoch	One complete pass through the dataset

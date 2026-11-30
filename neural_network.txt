@@ -1,0 +1,114 @@
+#  A Neural network is a machine learning model that learns pattern from data and uses those patterns to make predictions.
+# Architecture of neural Network
+# It has three types of layers: 
+    1. Input Layer - Receives the input data
+    2. Hidden Layer - Processes information and learns patterns
+    3. Output Layer - Produces the final predictions
+
+What is Neuron?
+- A neuron is the basic computational unit of neural network, and it receives inputs, multiples them by weights and adds a bias and applies an activation function.
+Its formula is:
+    z = (x1w1 + x2w2) + b
+    Output = f(z)
+
+Where:
+    x : Input
+    w : weights
+    b : bias
+    z : Weighted sum plus bias
+    f : Activation function
+
+How does Neural network learn?
+1 - Input data [Give the model examples]
+2 - Forward propagation [The network calculates a predictions]
+3 - Loss calculation [Compare the prediction with the actual answer]
+4 - Backpropagation [Calculate how the model's parameters contributed to the error]
+5 - Weight updates [Adjust weights to reduce the error]
+6 - Repeat [Continue training using more examples]
+
+- Neuron -> it is a small mathematical unit that takes inputs , perform calculations and produces an output.
+Ex:
+    Suppose we have these data
+    house area = 1500 sq ft
+    Number of bedroom = 3
+
+    Inputs => x1 = 1500 , x2 = 3
+    Wighted sum + bias => x = x1w1 + x2w2 + b
+    Output => y = f(z)
+
+- What are Weights: it determine how much influence each input has on the neuron's output
+Suppose: 
+
+Input           Value           Weight
+area            1500            0.04
+Bedrooms        3               2
+
+Now neuron multiplies each input by its corresponding weights
+    1500 * 0.04 => 60
+    3 * 2 = 6
+The weight sum is => 60 + 6 = 66
+Important: A higher numerical weight doesn't always mean greater practical importance because input features can have different scales. We usually normalize or standardize features when appropriate.
+
+- What is bias?
+Bias is an additional trainable parameter added to the weighted sum
+
+Suppose -> b = 5
+Then => z = (1500 * 0.04) + (3 * 2) + 5 
+        z = 71
+
+Why do we need bias?
+Without bias, the neuron's output is constrained by the inuts and weights. Bias gives the neuron additional flexibility to shift its output. It act as an adjustable constant
+
+## Complete Neuron formula
+\[
+z=\sum_{i=1}^{n}x_iw_i+b
+\]
+Where:
+- \(x_i\): Input feature.
+- \(w_i\): Corresponding weight.
+- \(b\): Bias.
+- \(n\): Number of input features.
+Then the activation function is applied:
+\[
+y=f(z)
+\]
+
+# How are weights and biases learned?
+Initially a neural network usually starts with initialized weights and biases
+During training:
+1. The network makes a prediction
+2. The prediction is compared with the actual answer
+3. The loss measures the prediction error
+4. The training algorithm adjusts weights and biases to reduce that error
+
+-------------------------------- Multiple Neurons and Weight Matrices -------------------------
+
+Suppose we have two input features:
+    X = [2,3]
+
+In our case our hidden layer has three neurons and each neuron has its own weights and bias, Each neuron receives the same inputs but uses different weights and biases
+
+Example:
+
+Neuron              Weight 1            Weight 2            Bias
+Neuron 1                2                   3                 1
+Neuron 2                4                   1                 2
+Neuron 3                1                   5                 3
+
+Our input -> x1 = 2, x2 = 3
+Neuron 1 -> x1 = (2 * 3) + (3 * 3) + 1 => x1 = 14
+Neuron 2 -> x2 = (2 * 4) + (3 * 1) + 2 => x2 = 13
+Neuron 3 -> x3 = (2 * 1) + (5 * 3) + 3 => x3 = 20
+
+Our final output is:
+            Z = [14,13,20]
+
+Note: A Hidden layer can have any number of neurons. It is not restricted to three. The number of neurons depends on the problem, model architecture and available computational resources.
+And on each layer neurons can be different
+
+# How do we decide the number of neurons?
+    There is no universal formula
+        1. Too few neurons can limit the model's ability to learn complex pattern
+        2. Too many neurons can increase computational cost and the risk of overfitting
+        3. We experiment with different architectures and evaluate their performance.
+    Note: the number of neurons is an architectural choice not a fixed rule.

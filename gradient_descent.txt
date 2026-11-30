@@ -1,0 +1,35 @@
+Gradient Descent is an optimization algorithm that adjust the weights and biases of a neural network to reduce its loss 
+    z = xw + b
+
+Example:
+    Actual Price - $300k
+    Predicted Price = $400k
+
+    Prediction is too high. so we need to adjust the model's weight so that its next prediction gets closer to $300k
+
+    How much should we change the weight?
+        That's where gradient comes in
+
+    Gradient => A Gradient tells us how the loss changes when a parameter changes
+    For example:
+        Positive Gradient -> Increase the weight increase the loss
+        Negative Gradient -> increase the weight decrease the loss
+        Zero Gradient -> locally, changing the weight has no first order effect on the loss
+
+    The Gradient helps us to determine the direction in which to update a weight
+
+# Learning Rate -> it controls how big each weight update will be.
+
+1. if updates are tiny, so Learning can be very slow
+2. If updates make steady progress toward minimum -> Learning rate is appropriate
+3. Updates may overshoot the minimum and cause instability -> Learning rate too large
+
+
+The complete idea : 
+Gradient Descent repeats these steps:
+1. Make a prediction.
+2. Calculate the loss.
+3. Calculate gradients.
+4. Update weights and biases.
+5. Make another prediction using updated parameters.
+6. Repeat.
